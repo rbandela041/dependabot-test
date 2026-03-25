@@ -1,12 +1,19 @@
 version: 2
 
 updates:
+  # GitHub Actions
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "daily" #test
+    labels:
+      - "dependencies"
+      - "github-actions"
 
+  # Node.js (npm)
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "daily" #test
+    labels:
+      - "dependencies"
